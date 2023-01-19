@@ -25,3 +25,5 @@ Notice if the change is made in `/etc/nix/nix.conf`
 ### Start the building process
 
 As the user `wafu`, under the directory of `nixconfig`, run `nixos-rebuild switch --flake ".#(hostname)" --use-remote-sudo`
+
+If using `sops-nix`, make sure the keys are under proper directory.
